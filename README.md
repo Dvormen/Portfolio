@@ -10,4 +10,7 @@
   <li>
     <a href="https://github.com/Dvormen/P2PApp.git">P2P app</a>
   </li>
+    <li>
+    <a href="https://github.com/Dvormen/Dog-Breed-Classifier.git">ML Project</a>
+  </li>
 </ol>
